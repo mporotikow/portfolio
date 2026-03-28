@@ -1,0 +1,27 @@
+/* ===== Reset ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== Variables ===== */
+:root {
+  --bg: #0f0f0f;
+  --text: #e8e8e8;
+  --accent: #7c6af7;
+}
+
+/* ===== Base ===== */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
